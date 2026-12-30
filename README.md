@@ -16,7 +16,7 @@
 
 ## 📌 Project Overview
 
-Student Performance Probability Analysis is a Mathematics and Statistics project developed using Python and various data analysis and visualization libraries.
+Expectation Decider is a Mathematics and Statistics project developed using Python and various data analysis and visualization libraries.
 
 The main objective of this project is to understand how probability concepts can be applied to real-world student performance data.
 
@@ -90,9 +90,9 @@ Probability measures the likelihood of an event occurring.
 
 ### Probability Formula
 
-\[
+$$
 P(A)=\frac{\text{Favourable Outcomes}}{\text{Total Outcomes}}
-\]
+$$
 
 ### Key Probability Terminology
 
@@ -124,17 +124,17 @@ Theoretical probability calculates the likelihood of an event using mathematical
 
 Example: Probability of a student passing the examination.
 
-\[
+$$
 P(A)=\frac{\text{Number of Pass Students}}{\text{Total Students}}
-\]
+$$
 
 **Empirical Probability**
 
 Empirical probability is calculated using observed data or experimental results.
 
-\[
+$$
 P(A)=\frac{\text{Observed Frequency of Event A}}{\text{Total Observations}}
-\]
+$$
 
 In this project, observed student data is used to explore the relationship between attendance and examination performance.
 
@@ -166,15 +166,15 @@ Calculated mean and variance of student attendance.
 
 **Mean:**
 
-\[
+$$
 \mu=\frac{\sum X}{N}
-\]
+$$
 
 **Variance:**
 
-\[
+$$
 \sigma^2=\frac{\sum(X-\mu)^2}{N}
-\]
+$$
 
 ### 4. Venn Diagram
 
@@ -206,23 +206,23 @@ In this project, a contingency table is created using:
 
 **1. Group Discussion AND Pass**
 
-\[
+$$
 P(A\cap B)=\frac{\text{Group Discussion and Pass Students}}{\text{Total Students}}
-\]
+$$
 
 **2. Probability of Passing**
 
-\[
+$$
 P(B)=\frac{\text{Total Pass Students}}{\text{Total Students}}
-\]
+$$
 
 **3. Conditional Probability**
 
 Probability of passing the examination given that a student participates in group discussions.
 
-\[
+$$
 P(B|A)=\frac{P(A\cap B)}{P(A)}
-\]
+$$
 
 ## 🔍 Understanding Relationships
 
@@ -232,9 +232,9 @@ Two events are independent when the occurrence of one event does not change the 
 
 Mathematical formula:
 
-\[
+$$
 P(A\cap B)=P(A)\times P(B)
-\]
+$$
 
 In this project, group discussion participation and examination results are explored to understand their relationship.
 
@@ -244,9 +244,9 @@ In this project, group discussion participation and examination results are expl
 
 Conditional probability measures the probability of an event occurring when another event has already occurred.
 
-\[
+$$
 P(A|B)=\frac{P(A\cap B)}{P(B)}
-\]
+$$
 
 Example: Probability of passing an examination given that a student has participated in a group discussion.
 
@@ -266,26 +266,31 @@ Suppose historical data shows:
 
 ### Bayes Theorem Formula
 
-\[
+$$
 P(Pass|HighAttendance)=
 \frac{P(HighAttendance|Pass)\times P(Pass)}
 {P(HighAttendance)}
-\]
+$$
 
-Using the given values:
+### Calculation
 
-\[
-=\frac{0.70\times0.60}
+$$
+P(Pass|HighAttendance)=
+\frac{0.70\times0.60}
 {(0.70\times0.60)+(0.40\times0.40)}
-\]
+$$
 
-\[
-=\frac{0.42}{0.58}=0.7241
-\]
+$$
+=\frac{0.42}{0.58}
+$$
 
-<badge color="success">Result: 0.72%</badge>
+$$
+=0.72
+$$
 
-Approximately 0.72% probability of passing given high attendance, based on the hypothetical historical probabilities.
+**Final Result: 0.72 (72%)**
+
+Approximately 72% probability that a student passes the examination given that the student has high attendance, based on the hypothetical historical probabilities.
 
 ## 🛠️ Technologies Used
 
@@ -315,11 +320,11 @@ Based on the analysis:
 
 ## 🎥 Video Explanation
 
-In this video, I explain the Student Performance Probability Analysis project, including the mathematical concepts, Python implementation, probability calculations, and statistical observations.
+In this video, I explain the Expectation Decider project, including the mathematical concepts, Python implementation, probability calculations, and statistical observations.
 
 🚀 **Watch the Complete Project Explanation:**
 
-🔗 [Click Here to Watch the Project Video]([YOUR_VIDEO_LINK_HERE](https://drive.google.com/file/d/1yF3Y8rTHf8uK00d0GCe45Bei6C0_FYLZ/view?usp=drive_link))
+[▶️ View Full Project Explanation](https://drive.google.com/file/d/1yF3Y8rTHf8uK00d0GCe45Bei6C0_FYLZ/view?usp=drive_link)
 
 ### Topics Covered in the Video
 
@@ -333,7 +338,6 @@ In this video, I explain the Student Performance Probability Analysis project, i
 - Independent and Conditional Probability
 - Bayes Theorem
 - Final Analysis and Insights
-
 
 ## ⚙️ Installation & Setup
 
@@ -381,3 +385,5 @@ Aspiring Machine Learning Engineer | Python | SQL | Pandas | NumPy | Mathematics
 GitHub: [himanshisangani64-beep](https://github.com/himanshisangani64-beep)
 
 ---
+
+⭐ If you find this project useful, feel free to explore and connect!
